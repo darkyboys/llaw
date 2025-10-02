@@ -61,6 +61,41 @@ rm -rf .temp-llaw
 
 These commands will consume soo much internet but they will eventually correctly install the fully working base of `LLAW` in your system and to launch it you will need to open the `Documents` and you will see a new directory called `LLAW` there just open that and you will find a lots of binaries there but there will be one named `llaw` just launch it and you will be fine.
 
+## Usage
+Launch the `llaw` binary where ever you have installed it (*defaults to ~/Documents*)
+You can either mod the settings directly from the GUI or with the Scripting Language (H699)
+
+*With GUI*
+ - Open the `llaw` and click on the `gear button` on the top right
+ - A Whole Menu will open , Tweak the inputs
+ - Hit the save button 
+ - Restart llaw to apply changes
+
+*With Scripting Language*
+ - Open the `~/.config/llaw/settings.cfg` file 
+ - Change the values in `""` double-quotes to tweak the settings
+ - Save the file
+ - Restart llaw to apply changes
+
+ **Default Config Which LLAW generated automatically if the config is missing**
+ ```ini
+user.name = "Annonymous"
+user.bio = "Annonymous"
+user.hobby = "Annonymous"
+user.gender = "Annonymous"
+user.origin = "Annonymous"
+ai.type = "Casual"
+ai.gender = "Female"
+ai.name = "Open Linux Local Ai"
+ai.author = "Author is unknown because it depends on the model"
+llaw.prompts = "you are running on Open Linux Local Ai Wrapper Around Llama.cpp (LLAW) which is giving you this behaviour, And the (LLAW) is an open source project under MIT License made by darkyboys/ghgltggamer but now is managed by the Open Source Community, Github repository is : https://github.com/darkyboys/llaw and this chat is completely private and stored in the RAM , And no one can see you and your client so feel free to talk."
+llaw.shell = "/bin/sh"
+model.path = "/home/gtg/Documents/model/model.gguf"
+llaw.memory_size = 16000
+llaw.context_window_size = 4000
+```
+
+---
 
 ## Contributing ?
 Feel free to fork / Modify and pull request.

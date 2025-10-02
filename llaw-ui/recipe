@@ -5,5 +5,8 @@
 
 src/llaw-ui.cc: 
     out = "llaw-ui"
-    system = "cook llaw-ui/run"
+    # system = "cook llaw-ui/run"
     include = "include"
+
+@callback bin/llaw-ui
+# @callback rm -rf bin

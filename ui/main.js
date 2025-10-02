@@ -298,6 +298,15 @@ saveBtn.addEventListener("click", () => {
   if (document.getElementById("llaw_prompts").value != ""){
     window.nativeBridge.invoke("cfgSetLlawPrompts", document.getElementById("llaw_prompts").value.replaceAll ("`", ""));
   }
+  if (document.getElementById("memory_size").value != ""){
+    window.nativeBridge.invoke("cfgSetLlawMemorySize", document.getElementById("memory_size").value.replaceAll ("e", ""));
+  }
+  if (document.getElementById("context_window_size").value != ""){
+    window.nativeBridge.invoke("cfgSetLlawContextWindowSize", document.getElementById("context_window_size").value.replaceAll ("e", ""));
+  }
+  if (document.getElementById("llaw_shell").value != ""){
+    window.nativeBridge.invoke("cfgSetLlawShell", document.getElementById("llaw_shell").value);
+  }
 
   window.nativeBridge.invoke("cfgWrite", "null");
 

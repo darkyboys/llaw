@@ -1,2 +1,2 @@
 cook.allow.logging
-rm -rf bin CookCache
+rm -rf bin CookCache include/llaw-ui
