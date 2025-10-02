@@ -33,8 +33,11 @@
         <input type="text" id="ai_type" placeholder="Ai Type: Casual" />
         <input type="text" id="ai_gender" placeholder="Ai Gender: Female" />
         <input type="text" id="ai_name" placeholder="Ai Name: Open Linux Local Ai" />
-        <input type="text" id="ai_author" placeholder="Ai Author: Author is unknown because it depends on the model" />
-        <textarea id="llaw_prompts" placeholder="you are running on Open Linux Local Ai Wrapper Around Llama.cpp (LLAW) ..."></textarea>
+        <input type="text" id="ai_author" placeholder="Ai Author: Unknown" />
+        <textarea id="llaw_prompts" placeholder="LLAW Prompts: you are running on Open Linux Local Ai Wrapper Around Llama.cpp (LLAW) ..."></textarea>
+        <input type="number" id="memory_size" placeholder="LLAW Memory Size (In Bytes): 16000 is usually the best">
+        <input type="number" id="context_window_size" placeholder="LLAW Context Window Size (In Bytes): 4000 is good">
+        <input type="text" id="llaw_shell" placeholder="Path To Your System Shell" />
       </div>
       <button id="save-settings" class="save-btn">💾 Save</button>
     </div>
